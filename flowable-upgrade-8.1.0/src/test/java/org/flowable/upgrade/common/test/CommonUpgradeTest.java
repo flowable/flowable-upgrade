@@ -40,7 +40,7 @@ public class CommonUpgradeTest extends UpgradeTestCase {
     		
     	});
     	
-    	assertEquals("8.1.0.1", commonSchemaVersion);
+    	assertEquals("8.1.0.3", commonSchemaVersion);
         
     }
 }
