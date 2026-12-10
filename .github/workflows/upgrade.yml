@@ -50,6 +50,7 @@ jobs:
         working-directory: flowable-upgrade/
         run: |
           ./mvnw install -DskipTests -Doracle.jdbc.version=18.3.0.0 -Doracle.jdbc.artifact=ojdbc8 -B -V --no-transfer-progress
+          ./mvnw dependency:get -Dartifact=com.oracle.database.jdbc:ojdbc8:12.2.0.1 -B --no-transfer-progress
           ./mvnw dependency:get -Dartifact=com.oracle.database.jdbc:ojdbc11:23.5.0.24.07 -B --no-transfer-progress
           ./mvnw dependency:get -Dartifact=org.codehaus.mojo:exec-maven-plugin:1.2.1 -B --no-transfer-progress
           ./mvnw dependency:get -Dartifact=org.apache.maven.surefire:surefire-junit4:2.12.4 -B --no-transfer-progress
